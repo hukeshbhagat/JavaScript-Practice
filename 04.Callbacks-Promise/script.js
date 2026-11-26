@@ -141,22 +141,35 @@
 
 // processArray(numbers,square);
 
-let users = ["Lucky", "Rahul", "Aman"];
+// let users = ["Lucky", "Rahul", "Aman"];
 
-function processUser(users, callback) {
-  for (let i of users) {
-    console.log(callback(i));
-  }
+// function processUser(users, callback) {
+//   for (let i of users) {
+//     console.log(callback(i));
+//   }
+// }
+
+// function welcomeUser(name) {
+//   return `Welcome ${name}`;
+// }
+
+// processUser(users, welcomeUser);
+
+// function showLength(name) {
+//   return `${name} = ${name.length}`;
+// }
+
+// processUser(users, showLength);
+
+
+const myPromise = new Promise((resolve,reject) => {
+  resolve("Success")
+  // reject("error")
+})
+
+async function getData() {
+  const result = await myPromise;
+  console.log(result)
+  
 }
-
-function welcomeUser(name) {
-  return `Welcome ${name}`;
-}
-
-processUser(users, welcomeUser);
-
-function showLength(name) {
-  return `${name} = ${name.length}`;
-}
-
-processUser(users, showLength);
+getData();

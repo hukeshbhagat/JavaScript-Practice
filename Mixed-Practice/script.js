@@ -372,45 +372,136 @@
 
 // 4.
 
-let input = document.querySelector("#inp")
-let button = document.querySelector("#btn")
-let order = document.querySelector("#orders")
-let counter = document.querySelector("#counters")
+// let input = document.querySelector("#inp")
+// let button = document.querySelector("#btn")
+// let order = document.querySelector("#orders")
+// let counter = document.querySelector("#counters")
 
-let count = 0
+// let count = 0
 
-counter.innerText = "Total tasks = " + count
+// counter.innerText = "Total tasks = " + count
 
-button.addEventListener("click",function() {
-    if(input.value.trim() === "") {
-        return
-    }
-    let li = document.createElement("li")
+// button.addEventListener("click",function() {
+//     if(input.value.trim() === "") {
+//         return
+//     }
+//     let li = document.createElement("li")
 
-    li.innerText = input.value
+//     li.innerText = input.value
 
-   let delBtn = document.createElement("button")
+//    let delBtn = document.createElement("button")
 
-   delBtn.innerText = "Delete"
+//    delBtn.innerText = "Delete"
 
-   count++;
-   counter.innerText = "Total tasks = " + count
+//    count++;
+//    counter.innerText = "Total tasks = " + count
 
-   delBtn.addEventListener("click",function() {
+//    delBtn.addEventListener("click",function() {
 
-    li.remove()
+//     li.remove()
 
-    count--;
-   counter.innerText = "Total tasks = " + count
+//     count--;
+//    counter.innerText = "Total tasks = " + count
 
-   })
+//    })
 
     
-    li.append(delBtn)
-    order.append(li)
-    input.value = ""
-    input.focus()
+//     li.append(delBtn)
+//     order.append(li)
+//     input.value = ""
+//     input.focus()
 
+// })
+
+
+// day 4
+
+
+// function greet(name,callback) {
+//     callback(name)
+// }
+
+// function sayHello(user) {
+//     console.log("Hello " + user)
+// }
+
+// greet("Lucky",sayHello)
+
+
+// function processUser(name,callback) {
+//     callback(name);
+// }
+
+// function sayHello(user) {
+//     console.log("Hello " + user + " Welcome back!")
+// }
+
+// processUser("Lucky",sayHello)
+
+
+
+// let arr  = [2,4,6,8];
+
+// function arrNo(arr,callback) {
+//     callback(arr)
+// }
+
+// function double(square) {
+//     for(let i of square) {
+//         console.log(i * 2)
+//     }
+// }
+// arrNo(arr,double)
+
+
+// function processUser(name,callback) {
+//     callback(name)
+// }
+
+// function sayHello(user) {
+//     console.log("Hello " + user + ", welcome back!")
+// }
+
+// processUser("Lucky",sayHello)
+
+
+// const myPromise = new Promise((resolve,reject) => {
+//     resolve("Login Successful")
+// })
+// myPromise.then((result) => {
+//     console.log(result)
+// })
+
+
+
+// const myPromise = new Promise((resolve,reject) => {
+//     // resolve("Successful")
+//     reject("Unsuccessful")
+// })
+// myPromise.then((result) =>{
+//     console.log(result)
+// })
+// .catch((error) =>{
+//     console.log(error)
+// })
+
+
+let myPromise = new Promise((resolve,reject) =>{
+    resolve("Login Successful")
+
+}) 
+myPromise.then((result) => {
+    console.log(result)
+
+    return "User Data Fetched"
+})
+.then((result) => {
+    console.log(result)
+
+    return "Dashboard Opened"
+})
+.then((result) => {
+    console.log(result)
 })
 
 
