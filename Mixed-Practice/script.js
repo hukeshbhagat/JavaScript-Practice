@@ -486,24 +486,87 @@
 // })
 
 
-let myPromise = new Promise((resolve,reject) =>{
-    resolve("Login Successful")
+// let myPromise = new Promise((resolve,reject) =>{
+//     resolve("Login Successful")
 
-}) 
+// }) 
+// myPromise.then((result) => {
+//     console.log(result)
+
+//     return "User Data Fetched"
+// })
+// .then((result) => {
+//     console.log(result)
+
+//     return "Dashboard Opened"
+// })
+// .then((result) => {
+//     console.log(result)
+// })
+
+
+// 2.
+
+// let arr = [1,2,3,4,5,6]
+
+// let evenNo = arr.filter((val) => {
+//     return val % 2 === 0
+// })
+// console.log(evenNo)
+
+// let arr = [2,4,5]
+
+// let square = arr.map((val) => {
+//     return val * val
+// })
+
+// console.log(square)
+
+
+// let arr = [1,2,3,4,5,6]
+
+// let sum = arr.reduce((acc,val) => {
+//     return acc + val
+// },0)
+
+// console.log(sum)
+
+// let profile = {
+//     name: "Hukesh",
+//     age: 24
+// }
+
+// let {name,age} = profile
+// console.log(name,age)
+
+
+
+// function greet(name) {
+//     console.log(`Hello ${name}`)
+// }
+
+// function user(name,callback) {
+//     callback(name)
+// }
+
+// user("Lucky",greet)
+
+
+let myPromise = new Promise((resolve,reject) => {
+    resolve("successful")
+    // reject("error")
+})
+
 myPromise.then((result) => {
     console.log(result)
-
-    return "User Data Fetched"
-})
-.then((result) => {
-    console.log(result)
-
-    return "Dashboard Opened"
+    return "Promise chaining completed"
 })
 .then((result) => {
     console.log(result)
 })
-
+.catch((error) => {
+    console.log(error)
+})
 
 
 

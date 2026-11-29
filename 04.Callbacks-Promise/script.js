@@ -162,14 +162,65 @@
 // processUser(users, showLength);
 
 
-const myPromise = new Promise((resolve,reject) => {
-  resolve("Success")
-  // reject("error")
-})
+// const myPromise = new Promise((resolve,reject) => {
+//   resolve("Success")
+//   // reject("error")
+// })
 
-async function getData() {
-  const result = await myPromise;
-  console.log(result)
+// async function getData() {
+//   const result = await myPromise;
+//   console.log(result)
+  
+// }
+// getData();
+
+
+
+
+// let myPromsie = new Promise((resolve,reject) => {
+// // resolve("Success")
+// reject("Error")
+// })
+
+// async function getData() {
+//   try {
+//     let result = await myPromsie
+//     console.log(result)
+//   }
+//   catch(error) {
+//     console.log(error)
+//   }
+  
+// }
+// getData()
+
+
+function login(username,password) {
+  let myPromise = new Promise((resolve,reject) => {
+    if(username === "hukesh1406" && password === 1234) {
+      resolve("Login Successful")
+
+    }
+    else{
+      reject("Invalid Username or Password")
+
+    }
+    
+    })
+    return myPromise
+}
+
+async function getData(username,password) {
+  try {
+    let result = await login(username,password)
+    console.log(result)
+    console.log("Welcome to Dashboard")
+  }
+  catch(error) {
+    console.log(error)
+
+  }
+
   
 }
-getData();
+getData("hukesh1406",1234)
