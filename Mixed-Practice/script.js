@@ -552,21 +552,21 @@
 // user("Lucky",greet)
 
 
-let myPromise = new Promise((resolve,reject) => {
-    resolve("successful")
-    // reject("error")
-})
+// let myPromise = new Promise((resolve,reject) => {
+//     resolve("successful")
+//     // reject("error")
+// })
 
-myPromise.then((result) => {
-    console.log(result)
-    return "Promise chaining completed"
-})
-.then((result) => {
-    console.log(result)
-})
-.catch((error) => {
-    console.log(error)
-})
+// myPromise.then((result) => {
+//     console.log(result)
+//     return "Promise chaining completed"
+// })
+// .then((result) => {
+//     console.log(result)
+// })
+// .catch((error) => {
+//     console.log(error)
+// })
 
 
 
