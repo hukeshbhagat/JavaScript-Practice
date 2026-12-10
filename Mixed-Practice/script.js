@@ -570,6 +570,66 @@
 
 
 
+// Fundamentals + Function 
+
+// Session -1
+
+// 1.
+// function checkEvenOdd(num) {
+//     if(num % 2 === 0) {
+//         return "Even"
+//     }else {
+//         return "Odd"
+//     }
+    
+// }
+// console.log(checkEvenOdd(10))
+// console.log(checkEvenOdd(7))
+
+// 2.
+
+// function sumArray(arr) {
+//     let total = 0
+//     for(let i of arr) {
+//         total += i
+        
+//     }
+//     return total
+// }
+// console.log(sumArray([10,20,30]))
+// console.log(sumArray([5,5,5]))
+
+// 3.
+// let arr = [10,45,20,8]
+// function findMax(arr) {
+//     let max = arr[0]
+//     for(let i of arr) {
+//         if(i > max) {
+//             max = i
+//         }
+//     }
+//     return max
+
+// }
+
+// console.log(findMax(arr))
+
+// 4.
+let arr = [1,3,5]
+
+function countEven(arr) {
+    let count = 0
+    for(let i of arr) {
+        if(i % 2 === 0) {
+            count++
+        }
+    }
+    return count
+}
+console.log(countEven(arr))
+
+
+
 
 
 
