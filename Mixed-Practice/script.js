@@ -615,18 +615,132 @@
 // console.log(findMax(arr))
 
 // 4.
-let arr = [1,3,5]
+// let arr = [1,3,5]
 
-function countEven(arr) {
-    let count = 0
-    for(let i of arr) {
-        if(i % 2 === 0) {
-            count++
-        }
-    }
-    return count
+// function countEven(arr) {
+//     let count = 0
+//     for(let i of arr) {
+//         if(i % 2 === 0) {
+//             count++
+//         }
+//     }
+//     return count
+// }
+// console.log(countEven(arr))
+
+
+// 10/12 session 2 Array + map + filter + reduce 
+
+// 1.
+// let numbers = [2,4,6,8];
+
+// let doubleNumber = numbers.map((arr) => {
+//     return arr * 2;
+// })
+// console.log(doubleNumber)
+
+
+// 2.
+// let number = [1,2,3,4,5,6,7,8];
+
+// let getEvenNumber = number.filter((arr) => {
+//     return arr % 2 === 0;
+// })
+// console.log(getEvenNumber)
+
+// 3.
+// let numbers = [10,20,30,40];
+
+// let total = numbers.reduce((acc,arr) => {
+//     return acc + arr
+// },0)
+// console.log(total)
+
+
+// 4.
+// let students = [
+//     {name: "Lucky", marks: 85},
+//     {name: "Dev", marks: 45},
+//     {name: "Nehal", marks: 75},
+//     {name: "Aman", marks: 35},
+// ]
+
+// let greaterMarks = students.filter((student) => {
+//     return student.marks > 50
+
+// })
+// console.log(greaterMarks)
+
+// let studentName = greaterMarks.map((student) => {
+//     return student.name
+// })
+// console.log(studentName)
+
+
+// 11/12 Session 3 - Object and ES6
+
+// 1.
+// const student = {
+//     name: "Lucky",
+//     age: 24,
+//     course: "Bsc IT",
+//     age : 25,
+//     city: "Nagpur"
+
+// }
+
+// console.log(student.name)
+
+
+// console.log(student.age)
+
+// console.log(student)
+
+// 2.
+// const product = {
+//     productName: "Laptop",
+//     price: 45000,
+//     brand: "HP"
+// };
+
+// let {productName,price,brand} = product
+
+// console.log(productName,price,brand)
+
+// 3.
+
+// const user = {
+//     name: "Lucky",
+//     age:24
+// };
+
+// const extraInfo = {
+//     city: "Nagpur",
+//     role: "Developer"
+// };
+
+// const profile = {...user,...extraInfo};
+
+// console.log(profile)
+
+// 4.
+
+function calculateTotal(...prices) {
+
+    let total = prices.reduce((acc,val) => {
+        return acc + val
+
+    },0)
+
+    console.log(total)
 }
-console.log(countEven(arr))
+calculateTotal(100,200,300)
+calculateTotal(50,50,100)
+
+
+
+
+
 
 
 
