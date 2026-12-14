@@ -725,18 +725,95 @@
 
 // 4.
 
-function calculateTotal(...prices) {
+// function calculateTotal(...prices) {
 
-    let total = prices.reduce((acc,val) => {
-        return acc + val
+//     let total = prices.reduce((acc,val) => {
+//         return acc + val
 
-    },0)
+//     },0)
 
-    console.log(total)
-}
-calculateTotal(100,200,300)
-calculateTotal(50,50,100)
+//     console.log(total)
+// }
+// calculateTotal(100,200,300)
+// calculateTotal(50,50,100)
 
+
+// 13/12 DOM + Events 
+
+// 1.
+// let head = document.querySelector("#heading")
+
+// head.innerText = "Welcome to JavaScript"
+
+
+// 2.
+// let head = document.querySelector("#counts")
+// let button = document.querySelector("#btn")
+
+// let count = 0
+
+
+
+// button.addEventListener("click",function() {
+    
+//     count++;
+//     head.innerText = "Total No = " + count
+
+
+// })
+
+// 3.
+
+// let input = document.querySelector("#username")
+
+// let button = document.querySelector("#submit")
+
+// let head = document.querySelector("#output")
+
+// button.addEventListener("click",function() {
+
+//      if(input.value.trim() !== "") {
+//         head.innerText = "Hello " + input.value
+
+
+//     }else {
+//          head.innerText = "Please enter your name"
+
+//     }
+
+// })
+
+// 4.
+
+let input = document.querySelector("#studentName")
+
+let button = document.querySelector("#addBtn")
+
+let order = document.querySelector("#studentList")
+
+button.addEventListener("click",function() {
+
+    if(input.value.trim() === "") {
+        return 
+    }
+
+    let list = document.createElement("li")
+    list.innerText = input.value
+
+    let delBtn = document.createElement("button")
+    delBtn.innerText = "Delete"
+
+    delBtn.addEventListener("click",function() {
+        list.remove()
+    })
+
+
+    order.append(list)
+    list.append(delBtn)
+    input.value = ""
+    input.focus()
+
+})
 
 
 
