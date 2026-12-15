@@ -785,36 +785,110 @@
 
 // 4.
 
-let input = document.querySelector("#studentName")
+// let input = document.querySelector("#studentName")
 
-let button = document.querySelector("#addBtn")
+// let button = document.querySelector("#addBtn")
 
-let order = document.querySelector("#studentList")
+// let order = document.querySelector("#studentList")
 
-button.addEventListener("click",function() {
+// button.addEventListener("click",function() {
 
-    if(input.value.trim() === "") {
-        return 
+//     if(input.value.trim() === "") {
+//         return 
+//     }
+
+//     let list = document.createElement("li")
+//     list.innerText = input.value
+
+//     let delBtn = document.createElement("button")
+//     delBtn.innerText = "Delete"
+
+//     delBtn.addEventListener("click",function() {
+//         list.remove()
+//     })
+
+
+//     order.append(list)
+//     list.append(delBtn)
+//     input.value = ""
+//     input.focus()
+
+// })
+
+
+// 15/12 Async js + Fetch API
+
+// 1.
+
+// function greet(name) {
+//     return "Hello " + name
+// }
+
+// function processUser(name, callback) {
+//     return callback(name)
+
+// }
+
+
+// console.log(processUser("Lucky",greet))
+
+
+// 2.
+
+// let login = new Promise((resolve,reject) => {
+
+//     resolve("Login Successful")
+//     // reject("Login Failed")
+// })
+// login
+// .then((msg) => {
+//     console.log(msg)
+// })
+// .catch((error) => {
+//     console.log(error)
+// })
+
+// 3.
+
+// async function getData() {
+//     try {
+//         let result = await login
+//         console.log(result)
+
+//     }
+//     catch(error) {
+//         console.log(error)
+        
+//     }
+
+   
+// }
+// getData()
+
+
+// 4.
+
+async function getUsers() {
+    try {
+        let response = await fetch("https://jsonplaceholder.typicode.com/users")
+
+        if (!response.ok) {
+            throw new Error("Error Data")
+
+        }
+        let users = await response.json()
+
+        users.forEach((user) => {
+            console.log(user.name + " - " + user.email + " - " + user.address.city)
+
+        })
     }
+    catch(error) {
+        console.log(error)
 
-    let list = document.createElement("li")
-    list.innerText = input.value
-
-    let delBtn = document.createElement("button")
-    delBtn.innerText = "Delete"
-
-    delBtn.addEventListener("click",function() {
-        list.remove()
-    })
-
-
-    order.append(list)
-    list.append(delBtn)
-    input.value = ""
-    input.focus()
-
-})
-
+    }
+}
+getUsers()
 
 
 
