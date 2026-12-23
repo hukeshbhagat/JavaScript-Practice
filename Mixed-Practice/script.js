@@ -868,29 +868,92 @@
 
 // 4.
 
-async function getUsers() {
-    try {
-        let response = await fetch("https://jsonplaceholder.typicode.com/users")
+// async function getUsers() {
+//     try {
+//         let response = await fetch("https://jsonplaceholder.typicode.com/users")
 
-        if (!response.ok) {
-            throw new Error("Error Data")
+//         if (!response.ok) {
+//             throw new Error("Error Data")
 
-        }
-        let users = await response.json()
+//         }
+//         let users = await response.json()
 
-        users.forEach((user) => {
-            console.log(user.name + " - " + user.email + " - " + user.address.city)
+//         users.forEach((user) => {
+//             console.log(user.name + " - " + user.email + " - " + user.address.city)
 
-        })
-    }
-    catch(error) {
-        console.log(error)
+//         })
+//     }
+//     catch(error) {
+//         console.log(error)
 
-    }
+//     }
+// }
+// getUsers()
+
+
+// 23/12 Session 6 Mixed Practice
+
+// 1.
+
+// let arr = [2, 3, 4, 5, 6];
+
+// function getEvenSquares(arr) {
+//     let result = []
+
+//     for( let i of arr) {
+//         if(i % 2 === 0) {
+//             result.push (i * i)
+        
+//     }
+//     }
+    
+
+//     return result 
+    
+    
+// }
+// console.log(getEvenSquares(arr))
+
+
+// 2.
+
+// const employee = {
+//     name: "Lucky",
+//     salary: 25000,
+//     skills: ["HTML","CSS","JavaScript"]
+// };
+
+// const {name,salary} = employee
+// console.log(name,salary)
+
+// const {skills} = employee
+// console.log(skills[0])
+
+// let copy = {
+//     ...employee,
+//     salary: 3000
+
+// }
+// console.log(copy)
+
+
+// 3.
+
+const students = [
+    {name: "A", marks: 80 },
+    {name: "B", marks: 70 },
+    {name: "C", marks: 90 }
+
+];
+
+function getTotalMarks(students) {
+
+    let Total = students.reduce((acc,val) => {
+        return acc + val.marks
+    },0)
+    return Total
 }
-getUsers()
-
-
+console.log(getTotalMarks(students))
 
 
 
