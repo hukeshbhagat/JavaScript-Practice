@@ -939,21 +939,111 @@
 
 // 3.
 
-const students = [
-    {name: "A", marks: 80 },
-    {name: "B", marks: 70 },
-    {name: "C", marks: 90 }
+// const students = [
+//     {name: "A", marks: 80 },
+//     {name: "B", marks: 70 },
+//     {name: "C", marks: 90 }
 
-];
+// ];
 
-function getTotalMarks(students) {
+// function getTotalMarks(students) {
 
-    let Total = students.reduce((acc,val) => {
-        return acc + val.marks
-    },0)
-    return Total
-}
-console.log(getTotalMarks(students))
+//     let Total = students.reduce((acc,val) => {
+//         return acc + val.marks
+//     },0)
+//     return Total
+// }
+// console.log(getTotalMarks(students))
+
+
+// 4. 24/12 Mixed Practice
+
+// let input = document.querySelector("#inp")
+
+// let counter = document.querySelector("#count")
+
+// // let count = 0
+
+// input.addEventListener("input",function() {
+
+//     if(input.value.length > 50) {
+//         input.value = input.value.slice(0,50)
+//     }
+//     counter.innerText = "Count No = " + input.value.length
+
+
+// })
+
+// 5.
+
+// async function getData() {
+//     try{
+//         let response = await fetch("https://jsonplaceholder.typicode.com/users")
+
+//         if(!response.ok) {
+//             throw new Error("error message")
+//         }
+
+//         let users = await response.json()
+
+//         users.forEach((user) => {
+//             if(user.address.city === "Gwenborough") {
+//                 console.log(user.name + "-" + user.email)
+//             }
+//         })
+
+//     }
+//     catch (error){
+//         console.log(error)
+
+//     }
+    
+// }
+// getData()
+
+
+// session 7 28/12
+
+// let data = new Promise((resolve,rejcet) => {
+
+//     resolve("Data Received")
+
+    
+// })
+
+
+// async function getData() {
+//         let result = await data
+//         console.log(result)
+        
+//     }
+
+//     getData()
+
+
+// let promise = new Promise((resolve,reject) => {
+//     reject("Something went wrong")
+// })
+
+// async function getData() {
+
+//     try {
+//         let result = await promise
+//         console.log(result)
+
+//     }
+//     catch(error) {
+//         console.log(error)
+
+//     }
+    
+    
+// }
+// getData()
+
+
+
+
 
 
 
