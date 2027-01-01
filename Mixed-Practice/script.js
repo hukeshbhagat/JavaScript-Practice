@@ -253,7 +253,6 @@
 // })
 // console.log(number)
 
-
 // // 2.
 
 // let student = {
@@ -268,7 +267,6 @@
 // let {name,city} = student;
 // console.log(name,city)
 
-
 // let {marks} = student
 
 // let total = marks.reduce((acc,val) => {
@@ -278,8 +276,6 @@
 // console.log(total)
 
 // console.log(`${name} from ${city} scored ${total} marks.`)
-
-
 
 // // 3.
 
@@ -296,7 +292,6 @@
 //     return sum
 // }
 // console.log(sumAll(10,20,30,40))
-
 
 // // function studentResult(student) {
 
@@ -315,25 +310,22 @@
 // // }
 // // console.log(studentResult(student))
 
-
 // day 3 11/11
 
 // let heading = document.querySelector("#head")
 
-// let button = document.querySelector("#btn") 
+// let button = document.querySelector("#btn")
 
 // let bgButton = document.querySelector("#bgbtn")
 
 // button.addEventListener("click",function() {
 //     heading.innerText = "Hello Lucky"
-    
-    
+
 // })
 
 // bgButton.addEventListener("click",function() {
 //         document.body.classList.toggle("mode")
 //     })
-
 
 // 3.
 
@@ -354,18 +346,15 @@
 
 // decreaseBtn.addEventListener("click",function() {
 
-    
 //     if(count > 0) {
 //         count--;
 //         counters.innerText = "Count = " + count
 //     }
-    
 
 // })
 
 // resetBtn.addEventListener("click",function() {
 
-    
 //     count = 0
 //     counters.innerText = "Count = " + count
 // })
@@ -405,7 +394,6 @@
 
 //    })
 
-    
 //     li.append(delBtn)
 //     order.append(li)
 //     input.value = ""
@@ -413,9 +401,7 @@
 
 // })
 
-
 // day 4
-
 
 // function greet(name,callback) {
 //     callback(name)
@@ -427,7 +413,6 @@
 
 // greet("Lucky",sayHello)
 
-
 // function processUser(name,callback) {
 //     callback(name);
 // }
@@ -437,8 +422,6 @@
 // }
 
 // processUser("Lucky",sayHello)
-
-
 
 // let arr  = [2,4,6,8];
 
@@ -453,7 +436,6 @@
 // }
 // arrNo(arr,double)
 
-
 // function processUser(name,callback) {
 //     callback(name)
 // }
@@ -464,15 +446,12 @@
 
 // processUser("Lucky",sayHello)
 
-
 // const myPromise = new Promise((resolve,reject) => {
 //     resolve("Login Successful")
 // })
 // myPromise.then((result) => {
 //     console.log(result)
 // })
-
-
 
 // const myPromise = new Promise((resolve,reject) => {
 //     // resolve("Successful")
@@ -485,11 +464,10 @@
 //     console.log(error)
 // })
 
-
 // let myPromise = new Promise((resolve,reject) =>{
 //     resolve("Login Successful")
 
-// }) 
+// })
 // myPromise.then((result) => {
 //     console.log(result)
 
@@ -503,7 +481,6 @@
 // .then((result) => {
 //     console.log(result)
 // })
-
 
 // 2.
 
@@ -522,7 +499,6 @@
 
 // console.log(square)
 
-
 // let arr = [1,2,3,4,5,6]
 
 // let sum = arr.reduce((acc,val) => {
@@ -539,8 +515,6 @@
 // let {name,age} = profile
 // console.log(name,age)
 
-
-
 // function greet(name) {
 //     console.log(`Hello ${name}`)
 // }
@@ -550,7 +524,6 @@
 // }
 
 // user("Lucky",greet)
-
 
 // let myPromise = new Promise((resolve,reject) => {
 //     resolve("successful")
@@ -568,9 +541,7 @@
 //     console.log(error)
 // })
 
-
-
-// Fundamentals + Function 
+// Fundamentals + Function
 
 // Session -1
 
@@ -581,7 +552,7 @@
 //     }else {
 //         return "Odd"
 //     }
-    
+
 // }
 // console.log(checkEvenOdd(10))
 // console.log(checkEvenOdd(7))
@@ -592,7 +563,7 @@
 //     let total = 0
 //     for(let i of arr) {
 //         total += i
-        
+
 //     }
 //     return total
 // }
@@ -628,8 +599,7 @@
 // }
 // console.log(countEven(arr))
 
-
-// 10/12 session 2 Array + map + filter + reduce 
+// 10/12 session 2 Array + map + filter + reduce
 
 // 1.
 // let numbers = [2,4,6,8];
@@ -638,7 +608,6 @@
 //     return arr * 2;
 // })
 // console.log(doubleNumber)
-
 
 // 2.
 // let number = [1,2,3,4,5,6,7,8];
@@ -655,7 +624,6 @@
 //     return acc + arr
 // },0)
 // console.log(total)
-
 
 // 4.
 // let students = [
@@ -676,7 +644,6 @@
 // })
 // console.log(studentName)
 
-
 // 11/12 Session 3 - Object and ES6
 
 // 1.
@@ -690,7 +657,6 @@
 // }
 
 // console.log(student.name)
-
 
 // console.log(student.age)
 
@@ -737,14 +703,12 @@
 // calculateTotal(100,200,300)
 // calculateTotal(50,50,100)
 
-
-// 13/12 DOM + Events 
+// 13/12 DOM + Events
 
 // 1.
 // let head = document.querySelector("#heading")
 
 // head.innerText = "Welcome to JavaScript"
-
 
 // 2.
 // let head = document.querySelector("#counts")
@@ -752,13 +716,10 @@
 
 // let count = 0
 
-
-
 // button.addEventListener("click",function() {
-    
+
 //     count++;
 //     head.innerText = "Total No = " + count
-
 
 // })
 
@@ -774,7 +735,6 @@
 
 //      if(input.value.trim() !== "") {
 //         head.innerText = "Hello " + input.value
-
 
 //     }else {
 //          head.innerText = "Please enter your name"
@@ -794,7 +754,7 @@
 // button.addEventListener("click",function() {
 
 //     if(input.value.trim() === "") {
-//         return 
+//         return
 //     }
 
 //     let list = document.createElement("li")
@@ -807,14 +767,12 @@
 //         list.remove()
 //     })
 
-
 //     order.append(list)
 //     list.append(delBtn)
 //     input.value = ""
 //     input.focus()
 
 // })
-
 
 // 15/12 Async js + Fetch API
 
@@ -829,9 +787,7 @@
 
 // }
 
-
 // console.log(processUser("Lucky",greet))
-
 
 // 2.
 
@@ -858,13 +814,11 @@
 //     }
 //     catch(error) {
 //         console.log(error)
-        
+
 //     }
 
-   
 // }
 // getData()
-
 
 // 4.
 
@@ -890,7 +844,6 @@
 // }
 // getUsers()
 
-
 // 23/12 Session 6 Mixed Practice
 
 // 1.
@@ -903,17 +856,14 @@
 //     for( let i of arr) {
 //         if(i % 2 === 0) {
 //             result.push (i * i)
-        
-//     }
-//     }
-    
 
-//     return result 
-    
-    
+//     }
+//     }
+
+//     return result
+
 // }
 // console.log(getEvenSquares(arr))
-
 
 // 2.
 
@@ -936,7 +886,6 @@
 // }
 // console.log(copy)
 
-
 // 3.
 
 // const students = [
@@ -955,7 +904,6 @@
 // }
 // console.log(getTotalMarks(students))
 
-
 // 4. 24/12 Mixed Practice
 
 // let input = document.querySelector("#inp")
@@ -970,7 +918,6 @@
 //         input.value = input.value.slice(0,50)
 //     }
 //     counter.innerText = "Count No = " + input.value.length
-
 
 // })
 
@@ -997,10 +944,9 @@
 //         console.log(error)
 
 //     }
-    
+
 // }
 // getData()
-
 
 // session 7 28/12
 
@@ -1008,18 +954,15 @@
 
 //     resolve("Data Received")
 
-    
 // })
-
 
 // async function getData() {
 //         let result = await data
 //         console.log(result)
-        
+
 //     }
 
 //     getData()
-
 
 // let promise = new Promise((resolve,reject) => {
 //     reject("Something went wrong")
@@ -1036,21 +979,29 @@
 //         console.log(error)
 
 //     }
-    
-    
+
 // }
 // getData()
 
+// 3.
 
+async function getUser() {
+  try {
+    let response = await fetch("https://jsonplaceholder.typicode.com/users");
 
+    if (!response.ok) {
+      throw new Error("response.ok");
+    }
 
+    let users = await response.json();
 
-
-
-
-
-
-
-
-
-
+    users.forEach((user) => {
+      if (user.address.city === "Gwenborough") {
+        console.log(user.name + "-" + user.email);
+      }
+    });
+  } catch (error) {
+    console.log(error);
+  }
+}
+getUser();
